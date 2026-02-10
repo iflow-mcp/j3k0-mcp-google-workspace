@@ -1,0 +1,7 @@
+[2026-02-10T10:58:06+00:00] [START] 开始处理项目: mcp-google-workspace
+[2026-02-10T10:58:16+00:00] [INFO] 项目类型: Node.js MCP服务端项目
+[2026-02-10T10:58:16+00:00] [INFO] 通信协议: stdio
+[2026-02-10T10:58:16+00:00] [INFO] SDK: @modelcontextprotocol/sdk
+[2026-02-10T10:58:34+00:00] [INFO] 修改package.json: name=@iflow-mcp/j3k0-mcp-gmail, bin=iflow-mcp-j3k0-mcp-gmail
+[2026-02-10T11:00:01+00:00] [SUCCESS] 本地测试成功！发现14个工具
+[2026-02-10T11:00:01+00:00] [INFO] 工具列表: gmail_list_accounts, gmail_query_emails, gmail_get_email, gmail_bulk_get_emails, gmail_delete_draft, gmail_get_attachment, gmail_bulk_save_attachments, gmail_archive, gmail_bulk_archive, calendar_list_accounts, calendar_list, calendar_get_events, calendar_create_event, calendar_delete_event

@@ -64,7 +64,8 @@ export class GAuthService {
 
   async initialize(): Promise<void> {
     try {
-      const gauthPath = path.resolve(process.cwd(), this.config.gauthFile);
+      // Use __dirname to resolve paths relative to the script location
+      const gauthPath = path.resolve(__dirname, '../../', this.config.gauthFile);
       const gauthData = await fs.readFile(gauthPath, 'utf8');
       const credentials = JSON.parse(gauthData);
 
@@ -90,12 +91,13 @@ export class GAuthService {
   }
 
   private getCredentialFilename(userId: string): string {
-    return path.join(this.config.credentialsDir, `.oauth2.${userId}.json`);
+    // Use __dirname to resolve paths relative to the script location
+    return path.join(__dirname, '../../', this.config.credentialsDir, `.oauth2.${userId}.json`);
   }
 
   async getAccountInfo(): Promise<AccountInfo[]> {
     try {
-      const accountsPath = path.resolve(process.cwd(), this.config.accountsFile);
+      const accountsPath = path.resolve(__dirname, '../../', this.config.accountsFile);
       const data = await fs.readFile(accountsPath, 'utf8');
       const { accounts } = JSON.parse(data);
       
